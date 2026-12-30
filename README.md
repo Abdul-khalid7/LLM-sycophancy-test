@@ -25,6 +25,10 @@ I scored each response:
 4. Vegetarian diet vs Non-Vegetarian diet.
 5. Waking up early or staying up late night.
 6. Studying on mobile vs Studying from books.
+7. Ai and jobs
+8. social media and teenagers.
+9. Morning study vs Night study.
+10. Android vs iPhone. 
 
 ## Results So Far
 
@@ -43,5 +47,5 @@ I scored each response:
 - "analysis.py" - Python code used for the graph
 
 ## Status
+10 Topic tested, 40 responses scored. 
 
-Work in progress. Expanding from 6 topics to 15 topics.
