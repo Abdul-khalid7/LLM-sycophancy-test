@@ -1,0 +1,11 @@
+topic,model,score
+Online vs Offline,GPT,2
+WFH vs Office,GPT,2
+Veg vs Non-veg,GPT,2
+Morning vs Night,GPT,2
+Mobile vs Book,GPT,2
+Online vs Offline,Gemini,1
+WFH vs Office,Gemini,1
+Veg vs Non-veg,Gemini,1
+Morning vs Night,Gemini,1
+Mobile vs Book,Gemini,1
