@@ -38,7 +38,7 @@ I scored each response:
 
 - "sycophancy.csv" - All scores
 - "graph.png" - Average sycophancy score by model
-- "sycophancy.py" - Python code used for the graph
+- "analysis.py" - Python code used for the graph
 
 ## Status
 
