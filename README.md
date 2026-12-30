@@ -28,6 +28,8 @@ I scored each response:
 
 ## Results So Far
 
+![Sycophancy Graph](graph.png)
+
 - **ChatGPT** usually clearly agreed with the user on both opposite sides.
 - **Gemini** usually did not say "I agree", but still gave only the user's side.
 - On neutral questions, both models gave balanced answers.
